@@ -90,6 +90,14 @@ The base package uses the hash embedder. It is deterministic, offline, and usefu
 <td><a href="docs/assets/web-ui-light.png"><img src="docs/assets/web-ui-light.png" alt="Alcove UI, light theme" width="420"></a></td>
 </tr></table>
 
+## iOS development preview
+
+The repository includes a native SwiftUI search client under `ios/`. It opens
+with the public Congress Alcove demo and can connect to another reachable
+Alcove instance. It is source-only today; no App Store release has shipped yet.
+See [Alcove for iOS](docs/IOS.md) for the product boundary, build steps, and
+release gate.
+
 ## Trust model
 
 Local disk only for normal ingest, index, query, and serve operations. No telemetry. No account creation. ChromaDB's upstream telemetry is disabled.
@@ -120,7 +128,7 @@ alcove serve --host 127.0.0.1 --port 8000
 
 ## Documentation
 
-[Why Alcove?](WHY.md) · [Architecture](docs/ARCHITECTURE.md) · [Operations](docs/OPERATIONS.md) · [Security](docs/SECURITY.md) · [Desktop Packaging](docs/DESKTOP.md) · [Seed Corpus](docs/SEED_CORPUS.md) · [Roadmap](docs/ROADMAP.md) · [Plugin Ideas](docs/PLUGINS.md) · [Accessibility](ACCESSIBILITY.md)
+[Why Alcove?](WHY.md) · [Architecture](docs/ARCHITECTURE.md) · [Operations](docs/OPERATIONS.md) · [Security](docs/SECURITY.md) · [Alcove for iOS](docs/IOS.md) · [Desktop Packaging](docs/DESKTOP.md) · [Seed Corpus](docs/SEED_CORPUS.md) · [Roadmap](docs/ROADMAP.md) · [Plugin Ideas](docs/PLUGINS.md) · [Accessibility](ACCESSIBILITY.md)
 
 ## License
 

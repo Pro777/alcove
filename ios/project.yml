@@ -1,0 +1,45 @@
+name: Alcove
+
+options:
+  bundleIdPrefix: software.alcove
+  deploymentTarget:
+    iOS: "17.0"
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    DEVELOPMENT_TEAM: ""
+
+targets:
+  Alcove:
+    type: application
+    platform: iOS
+    sources:
+      - path: Alcove
+    info:
+      path: Alcove/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: software.alcove.ios
+        PRODUCT_NAME: Alcove
+        MARKETING_VERSION: 0.1.0
+        CURRENT_PROJECT_VERSION: 1
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1,2"
+    scheme:
+      testTargets:
+        - AlcoveTests
+
+  AlcoveTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: AlcoveTests
+    dependencies:
+      - target: Alcove
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: software.alcove.ios.tests
+        GENERATE_INFOPLIST_FILE: YES

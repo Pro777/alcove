@@ -44,6 +44,12 @@ These buckets track design and future work without tying public docs to private 
 
 ## Near-term
 
+**iOS client preview.** A native SwiftUI search client now lives under `ios/`.
+It connects to current Alcove APIs and falls back to the legacy query response
+used by the public Congress demo. App Store distribution remains pending the
+signing, device, accessibility, screenshot, and submission gates in
+[Alcove for iOS](IOS.md).
+
 **Desktop packaging preparation.** Keep Briefcase metadata public and minimal, document that no desktop app bundle ships yet, and add checks that prevent accidental private paths, hostnames, or release claims from entering packaging files. The first milestone is packaging readiness, not an app-shaped wrapper around an unfinished experience.
 
 **More file formats.** RTF, ODT, and XLSX ship in 0.5.0, and PPTX support

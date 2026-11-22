@@ -1,0 +1,437 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2F6C67A9E0632766B6C4906C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E583179F75080A157E233921 /* ContentView.swift */; };
+		4FA728E19A102292675BE42E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3B4D6D2BE8F424A31F2CF64D /* PrivacyInfo.xcprivacy */; };
+		61E3B8EC74C16927A8E1239F /* AlcoveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 883E128538051CE1C8BFB89B /* AlcoveApp.swift */; };
+		7D274A563951F2D4396306C8 /* AlcoveClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D9B74B757179AC99D03E203 /* AlcoveClient.swift */; };
+		8C28898290029C25B5B358C7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A9BD56DE5E0A1058734FB22E /* Assets.xcassets */; };
+		DEF2E7C3634CD0B2092FB078 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0B5D8B8D583A6FD2B5DF56F /* Models.swift */; };
+		ED520E2C1846B250F26D4004 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 379C486F4D433F829FC9308D /* AppModel.swift */; };
+		F37ECEE475CEF1B756A5485F /* AlcoveClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3C3FE2BFE66F411B5ED7111 /* AlcoveClientTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		37377BA5A182FB2FC20A5881 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 559415BB33A37F03A4313380 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8BCB8555E1A818673560E4D1;
+			remoteInfo = Alcove;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		379C486F4D433F829FC9308D /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		3B4D6D2BE8F424A31F2CF64D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		5A37ED2138DA3428E2E40CE8 /* Alcove.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Alcove.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D9B74B757179AC99D03E203 /* AlcoveClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlcoveClient.swift; sourceTree = "<group>"; };
+		8116D458CFF68D19A2F18708 /* AlcoveTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AlcoveTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		834C47F6684555266D8F086C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		883E128538051CE1C8BFB89B /* AlcoveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlcoveApp.swift; sourceTree = "<group>"; };
+		A3C3FE2BFE66F411B5ED7111 /* AlcoveClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlcoveClientTests.swift; sourceTree = "<group>"; };
+		A9BD56DE5E0A1058734FB22E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D0B5D8B8D583A6FD2B5DF56F /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		E583179F75080A157E233921 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		283E7DBBE8942009E9B0BF6B /* AlcoveTests */ = {
+			isa = PBXGroup;
+			children = (
+				A3C3FE2BFE66F411B5ED7111 /* AlcoveClientTests.swift */,
+			);
+			path = AlcoveTests;
+			sourceTree = "<group>";
+		};
+		8925E526618711D6C90276FF /* Alcove */ = {
+			isa = PBXGroup;
+			children = (
+				883E128538051CE1C8BFB89B /* AlcoveApp.swift */,
+				7D9B74B757179AC99D03E203 /* AlcoveClient.swift */,
+				379C486F4D433F829FC9308D /* AppModel.swift */,
+				A9BD56DE5E0A1058734FB22E /* Assets.xcassets */,
+				E583179F75080A157E233921 /* ContentView.swift */,
+				834C47F6684555266D8F086C /* Info.plist */,
+				D0B5D8B8D583A6FD2B5DF56F /* Models.swift */,
+				3B4D6D2BE8F424A31F2CF64D /* PrivacyInfo.xcprivacy */,
+			);
+			path = Alcove;
+			sourceTree = "<group>";
+		};
+		BC14456D773BD677EDCD6AC0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5A37ED2138DA3428E2E40CE8 /* Alcove.app */,
+				8116D458CFF68D19A2F18708 /* AlcoveTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E6D566FB74B04373DBFA97CB = {
+			isa = PBXGroup;
+			children = (
+				8925E526618711D6C90276FF /* Alcove */,
+				283E7DBBE8942009E9B0BF6B /* AlcoveTests */,
+				BC14456D773BD677EDCD6AC0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		047778243E0F913E8F17F118 /* AlcoveTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A45FEDE46599003AF4887D45 /* Build configuration list for PBXNativeTarget "AlcoveTests" */;
+			buildPhases = (
+				5AC493C12758FCE8336D474A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				60B84E99E1848BC84CD1902E /* PBXTargetDependency */,
+			);
+			name = AlcoveTests;
+			packageProductDependencies = (
+			);
+			productName = AlcoveTests;
+			productReference = 8116D458CFF68D19A2F18708 /* AlcoveTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8BCB8555E1A818673560E4D1 /* Alcove */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CBAEDAB1FE905E8C67DEFF13 /* Build configuration list for PBXNativeTarget "Alcove" */;
+			buildPhases = (
+				947F052AFBF823DEB320CD16 /* Sources */,
+				39358F09339EA408C88B68ED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Alcove;
+			packageProductDependencies = (
+			);
+			productName = Alcove;
+			productReference = 5A37ED2138DA3428E2E40CE8 /* Alcove.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		559415BB33A37F03A4313380 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					047778243E0F913E8F17F118 = {
+						DevelopmentTeam = "";
+					};
+					8BCB8555E1A818673560E4D1 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3C4AB2E2E0C31276944FABBF /* Build configuration list for PBXProject "Alcove" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E6D566FB74B04373DBFA97CB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BC14456D773BD677EDCD6AC0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8BCB8555E1A818673560E4D1 /* Alcove */,
+				047778243E0F913E8F17F118 /* AlcoveTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		39358F09339EA408C88B68ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C28898290029C25B5B358C7 /* Assets.xcassets in Resources */,
+				4FA728E19A102292675BE42E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5AC493C12758FCE8336D474A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F37ECEE475CEF1B756A5485F /* AlcoveClientTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		947F052AFBF823DEB320CD16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				61E3B8EC74C16927A8E1239F /* AlcoveApp.swift in Sources */,
+				7D274A563951F2D4396306C8 /* AlcoveClient.swift in Sources */,
+				ED520E2C1846B250F26D4004 /* AppModel.swift in Sources */,
+				2F6C67A9E0632766B6C4906C /* ContentView.swift in Sources */,
+				DEF2E7C3634CD0B2092FB078 /* Models.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		60B84E99E1848BC84CD1902E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8BCB8555E1A818673560E4D1 /* Alcove */;
+			targetProxy = 37377BA5A182FB2FC20A5881 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7B733684FC5A61E9CB024D52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A8C3416660E9AFBF55A5CC40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Alcove/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = software.alcove.ios;
+				PRODUCT_NAME = Alcove;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CD017F7BFB8028F24295D5FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = software.alcove.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Alcove.app/Alcove";
+			};
+			name = Release;
+		};
+		EA5FB58F487B8EE6539108A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = software.alcove.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Alcove.app/Alcove";
+			};
+			name = Debug;
+		};
+		EE26B5334F67B9F663EAF13D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F5EC7A8225E90933395E24EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Alcove/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = software.alcove.ios;
+				PRODUCT_NAME = Alcove;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3C4AB2E2E0C31276944FABBF /* Build configuration list for PBXProject "Alcove" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE26B5334F67B9F663EAF13D /* Debug */,
+				7B733684FC5A61E9CB024D52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A45FEDE46599003AF4887D45 /* Build configuration list for PBXNativeTarget "AlcoveTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA5FB58F487B8EE6539108A4 /* Debug */,
+				CD017F7BFB8028F24295D5FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CBAEDAB1FE905E8C67DEFF13 /* Build configuration list for PBXNativeTarget "Alcove" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8C3416660E9AFBF55A5CC40 /* Debug */,
+				F5EC7A8225E90933395E24EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 559415BB33A37F03A4313380 /* Project object */;
+}
